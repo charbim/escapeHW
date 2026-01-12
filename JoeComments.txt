@@ -1,0 +1,9 @@
+The plan isn't super clear. I see the vision but not exactly the overall shape of the project. How will it be a roguelike? Does the character move through levels in 2D, 3D? Do they go in rooms or are they just presented with challenges?
+
+Boredom bar
+popularity bar -- what are these? 
+makeout staircase, what is this? Seriously, I have never heard of one of these at HW.
+
+I think its cool that it is open ended. But currently it doesn't seem like a game. It seems like a bunch of ideas for HW mini games which will have very little connection. Endless possibilities sounds great but this seems like there needs to be a MUCH clearer plan as to the actual flow of the game. 
+
+I don't understand the Orange Chicken. Orange Chicken is the best food that the caf serves, why would it give me food poisoning? 
